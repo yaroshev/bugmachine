@@ -63,6 +63,30 @@ The app uses Google's Gemini API through the `@google/generative-ai` package. Th
 - Response parsing and error handling
 - Code summary generation
 
+## Deployment
+
+### Netlify Deployment
+
+1. **Fork/Clone this repository**
+2. **Connect to Netlify**
+   - Go to [Netlify](https://netlify.com)
+   - Click "New site from Git"
+   - Connect your GitHub repository
+3. **Configure Environment Variables**
+   - In Netlify dashboard, go to Site settings > Environment variables
+   - Add: `VITE_GEMINI_API_KEY` with your Gemini API key
+4. **Deploy**
+   - Netlify will automatically build and deploy
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+
+### Other Platforms
+
+For Vercel, Railway, or other platforms:
+1. Set the `VITE_GEMINI_API_KEY` environment variable
+2. Build command: `npm run build`
+3. Output directory: `dist`
+
 ## Development
 
 ```bash
